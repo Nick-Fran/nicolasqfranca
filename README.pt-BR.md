@@ -113,8 +113,8 @@ Neste GitHub você vai encontrar:
 
 ## 📫 Contato
 
-- LinkedIn: [nicolas-q-franca](www.linkedin.com/in/nicolas-q-franca)
-- GitHub: [Nick-Fran](https://github.com/Nick-Fran/nicolasqfranca)
+- LinkedIn: [nicolas-q-franca](https://www.linkedin.com/in/nicolas-q-franca)
+- GitHub: [Nick-Fran](https://github.com/Nick-Fran)
 - Email: nicolas.queirozvf@gmail.com
 
 ---
